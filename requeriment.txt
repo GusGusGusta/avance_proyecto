@@ -1,0 +1,51 @@
+npx create-next-app@latest intra-digi      
+
+npm install mysql2
+
+npm install axios bcryptjs jsonwebtoken cookie
+
+npm install jose
+
+npm install js-cookie jwt-decode lucide-react
+
+npm install qrcode 
+npm install sweetalert2
+npm install lucide-react
+npm install react-datepicker
+npm install node-fetch form-data 
+
+
+mapas{
+npm install react-leaflet leaflet
+npm install maplibre-gl react-map-gl
+}
+
+npm install papaparse
+npm install multer
+npm install recharts
+
+npm install @tanstack/react-table
+
+npm install formidable
+
+
+-- galaxy
+npm install ogl
+
+-- bolas
+npm i three
+
+-- layer
+npm i three meshline @react-three/fiber @react-three/drei @react-three/rapier
+
+tree /f -I ".next|node_modules"
+tree /f | findstr /v "node_modules"> tree.txt
+
+
+modo desarrollador:
+npm run dev
+
+
+modo publicacion:
+npm run build
+npm run start
